@@ -1,69 +1,231 @@
 {
-  "generated_at": "2026-12-03T10:41:11.771025",
+  "generated_at": "2026-12-04T07:15:52.692537",
   "candidates": [
     {
-      "symbol": "QTC",
-      "name": "Quantus",
-      "token_address": "0x1701da178cea21783967f790e3c362d255935c3c",
-      "pool_address": "0x316021d5373c9465fa8538a4b03392c2a36f9bc0",
-      "reserve_usd": 18109689.5646,
-      "volume_24h_usd": 2930714.11525454,
-      "price_usd": 68.4230950779691,
-      "created_at": "2026-12-03T10:35:22Z",
-      "age_hours": 0.09,
+      "symbol": "ELSA",
+      "name": "ELSA",
+      "token_address": "0x5941c6ad593e66ca9021de647852190228f0eeaf",
+      "pool_address": "0x38f19fde84804d481ec705db6e11395f70043461",
+      "reserve_usd": 137750.1485,
+      "volume_24h_usd": 6758.2786722643,
+      "price_usd": 1.19714000031189e-05,
+      "created_at": "2026-12-04T06:56:15Z",
+      "age_hours": 0.32,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "checked_ok",
+        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24ELSA%20OR%200x5941c6ad593e66ca9021de647852190228f0eeaf&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0x38f19fde84804d481ec705db6e11395f70043461",
+        "explorer": "https://basescan.org/token/0x5941c6ad593e66ca9021de647852190228f0eeaf"
+      }
+    },
+    {
+      "symbol": "BUNKER",
+      "name": "Bunker Mode",
+      "token_address": "0x3a886ad85822a9bed6f1a1d54541126721a3e0a5",
+      "pool_address": "0x5bf3e55e982654b792dbf9bebb036bcd67e2724292396304f0589946348a2b9f",
+      "reserve_usd": 103065.2974,
+      "volume_24h_usd": 121162.841461124,
+      "price_usd": 0.00233551510217796,
+      "created_at": "2026-12-04T06:17:59Z",
+      "age_hours": 0.95,
+      "network": "eth",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3a886ad85822a9bed6f1a1d54541126721a3e0a5&chainID=1"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24BUNKER%20OR%200x3a886ad85822a9bed6f1a1d54541126721a3e0a5&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/eth/0x5bf3e55e982654b792dbf9bebb036bcd67e2724292396304f0589946348a2b9f",
+        "explorer": "https://etherscan.io/token/0x3a886ad85822a9bed6f1a1d54541126721a3e0a5"
+      }
+    },
+    {
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "token_address": "0xe22a348751fc66b0ff8fd5321e12fd48f98aa777",
+      "pool_address": "0xd8c27164ad1bfb1c6c1caf951d774a2d63cef7bc1303a328197389cb47c879b1",
+      "reserve_usd": 50516.4526,
+      "volume_24h_usd": 11145.8746767472,
+      "price_usd": 2.35090568171177e-05,
+      "created_at": "2026-12-04T07:07:40Z",
+      "age_hours": 0.13,
       "network": "base",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1701da178cea21783967f790e3c362d255935c3c&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xe22a348751fc66b0ff8fd5321e12fd48f98aa777&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24QTC%20OR%200x1701da178cea21783967f790e3c362d255935c3c&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24Jesus%20OR%200xe22a348751fc66b0ff8fd5321e12fd48f98aa777&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0x316021d5373c9465fa8538a4b03392c2a36f9bc0",
-        "explorer": "https://basescan.org/token/0x1701da178cea21783967f790e3c362d255935c3c"
+        "dexscreener": "https://dexscreener.com/base/0xd8c27164ad1bfb1c6c1caf951d774a2d63cef7bc1303a328197389cb47c879b1",
+        "explorer": "https://basescan.org/token/0xe22a348751fc66b0ff8fd5321e12fd48f98aa777"
       }
     },
     {
-      "symbol": "ROSEBAR",
-      "name": "ROSEBANK OIL BARREL",
-      "token_address": "HiJwhMJWNqckB8iFcyiNsv4cR5BKHFx4pjPZXU6Ypump",
-      "pool_address": "7pfGw6JPzbaMYY5emku9hBM9RADHweMfJqxzt1yV2A4m",
-      "reserve_usd": 77148.4087,
-      "volume_24h_usd": 6774.2094930566,
-      "price_usd": 0.06759058381499469,
-      "created_at": "2026-12-03T10:39:54Z",
-      "age_hours": 0.02,
-      "network": "solana",
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "token_address": "0x94808afdc5626e8bc183d1acdd6c66a897b7d46b",
+      "pool_address": "0xaf0a334827a384e8dab3279cf330140e1d08a540c9dcd6f247121f03df698789",
+      "reserve_usd": 42622.09,
+      "volume_24h_usd": 36994.3236897226,
+      "price_usd": 0.000324306942949799,
+      "created_at": "2026-12-04T06:36:59Z",
+      "age_hours": 0.64,
+      "network": "eth",
       "website": null,
       "twitter_handle": null,
-      "description": "The Rosebank oilfield delay fuels a British political dispute over energy security. The story appeared in recent coverage, although its timing within the requested twelve-hour window could not be confirmed.",
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x94808afdc5626e8bc183d1acdd6c66a897b7d46b&chainID=1"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24Jesus%20OR%200x94808afdc5626e8bc183d1acdd6c66a897b7d46b&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/eth/0xaf0a334827a384e8dab3279cf330140e1d08a540c9dcd6f247121f03df698789",
+        "explorer": "https://etherscan.io/token/0x94808afdc5626e8bc183d1acdd6c66a897b7d46b"
+      }
+    },
+    {
+      "symbol": "Qrog",
+      "name": "Qrog",
+      "token_address": "49VANjhK2EnULTxHAXTM69aUZ2qd9RvHsx1eB3y2Foir",
+      "pool_address": "81eom7frMJMRntozF2cEtZA6VqBqofWincaaf8f7f3SB",
+      "reserve_usd": 37952.9553,
+      "volume_24h_usd": 10729.8959542607,
+      "price_usd": 1.9115484223981755e-05,
+      "created_at": "2026-12-04T07:14:40Z",
+      "age_hours": 0.01,
+      "network": "solana",
+      "website": null,
+      "twitter_handle": "devvy0x/status/2128747472247980244",
+      "description": null,
       "honeypot": {
         "status": "not_supported",
         "detail": "solana not supported by this honeypot check (EVM-only)"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24ROSEBAR%20OR%20HiJwhMJWNqckB8iFcyiNsv4cR5BKHFx4pjPZXU6Ypump&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
+        "x_link": "https://x.com/devvy0x/status/2128747472247980244",
+        "x_link_is_self_reported": true,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/solana/7pfGw6JPzbaMYY5emku9hBM9RADHweMfJqxzt1yV2A4m",
-        "explorer": "https://solscan.io/token/HiJwhMJWNqckB8iFcyiNsv4cR5BKHFx4pjPZXU6Ypump"
+        "dexscreener": "https://dexscreener.com/solana/81eom7frMJMRntozF2cEtZA6VqBqofWincaaf8f7f3SB",
+        "explorer": "https://solscan.io/token/49VANjhK2EnULTxHAXTM69aUZ2qd9RvHsx1eB3y2Foir"
       }
     },
     {
-      "symbol": "\u5e01\u5b89\u82f1",
-      "name": "\u5e01\u5b89\u82f1\u96c4",
-      "token_address": "0xb87b7d547f49fe2d38eb8ee827b0d48fa6667777",
-      "pool_address": "0x0d0a17b1cdf3da0e47ff38ae9cd63b5b32589663",
-      "reserve_usd": 28876.7905,
-      "volume_24h_usd": 28306.6931751691,
-      "price_usd": 0.000116497151257424,
-      "created_at": "2026-12-03T10:34:26Z",
+      "symbol": "X StarLink",
+      "name": "X StarLink",
+      "token_address": "0x31a3eaf12538f6abeace165645ba36be5f21ffff",
+      "pool_address": "0x4b6574536dd38cf9d027d77bb8b6ceec9b563f0b",
+      "reserve_usd": 29889.8009,
+      "volume_24h_usd": 5512.474055088,
+      "price_usd": 0.178796083018112,
+      "created_at": "2026-12-04T07:05:47Z",
+      "age_hours": 0.16,
+      "network": "bsc",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x31a3eaf12538f6abeace165645ba36be5f21ffff&chainID=56"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24X%20StarLink%20OR%200x31a3eaf12538f6abeace165645ba36be5f21ffff&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/bsc/0x4b6574536dd38cf9d027d77bb8b6ceec9b563f0b",
+        "explorer": "https://bscscan.com/token/0x31a3eaf12538f6abeace165645ba36be5f21ffff"
+      }
+    },
+    {
+      "symbol": "\u6bd2\u3046\u3055",
+      "name": "Poisonous Rabbit",
+      "token_address": "0xceca45aa4af6b8447cae234c76fc0fc4cdce7777",
+      "pool_address": "0x2c397082c9372e98417ec5ea6771484fb447d2eb",
+      "reserve_usd": 22508.9112,
+      "volume_24h_usd": 7721.7309202228,
+      "price_usd": 7.22308382780234e-05,
+      "created_at": "2026-12-04T07:11:48Z",
+      "age_hours": 0.06,
+      "network": "bsc",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xceca45aa4af6b8447cae234c76fc0fc4cdce7777&chainID=56"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24%E6%AF%92%E3%81%86%E3%81%95%20OR%200xceca45aa4af6b8447cae234c76fc0fc4cdce7777&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/bsc/0x2c397082c9372e98417ec5ea6771484fb447d2eb",
+        "explorer": "https://bscscan.com/token/0xceca45aa4af6b8447cae234c76fc0fc4cdce7777"
+      }
+    },
+    {
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "token_address": "0xe98b4356fd6a508e1461cae47a2d3836bfabf777",
+      "pool_address": "0xf9c78b74e974f099561ad383ae09c9ccabb98b6157a804db0297e7c102247e79",
+      "reserve_usd": 20750.1293,
+      "volume_24h_usd": 8378.4060131206,
+      "price_usd": 1.58666991036873e-05,
+      "created_at": "2026-12-04T06:54:30Z",
+      "age_hours": 0.35,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xe98b4356fd6a508e1461cae47a2d3836bfabf777&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24Jesus%20OR%200xe98b4356fd6a508e1461cae47a2d3836bfabf777&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0xf9c78b74e974f099561ad383ae09c9ccabb98b6157a804db0297e7c102247e79",
+        "explorer": "https://basescan.org/token/0xe98b4356fd6a508e1461cae47a2d3836bfabf777"
+      }
+    },
+    {
+      "symbol": "TheBigCand",
+      "name": "TheBigCandela",
+      "token_address": "0xb355117fde51e245ac4d6e9dc69c74eb8314c777",
+      "pool_address": "0x8ff23fa7108b9d0effdd7368805e1aa81f9274c07dd12b8571e34c04f1642d77",
+      "reserve_usd": 16641.0091,
+      "volume_24h_usd": 2330.8829437048,
+      "price_usd": 8.85646036664289e-06,
+      "created_at": "2026-12-04T07:08:34Z",
       "age_hours": 0.11,
       "network": "bsc",
       "website": null,
@@ -71,96 +233,96 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xb87b7d547f49fe2d38eb8ee827b0d48fa6667777&chainID=56"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xb355117fde51e245ac4d6e9dc69c74eb8314c777&chainID=56"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24%E5%B8%81%E5%AE%89%E8%8B%B1%20OR%200xb87b7d547f49fe2d38eb8ee827b0d48fa6667777&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24TheBigCand%20OR%200xb355117fde51e245ac4d6e9dc69c74eb8314c777&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x0d0a17b1cdf3da0e47ff38ae9cd63b5b32589663",
-        "explorer": "https://bscscan.com/token/0xb87b7d547f49fe2d38eb8ee827b0d48fa6667777"
+        "dexscreener": "https://dexscreener.com/bsc/0x8ff23fa7108b9d0effdd7368805e1aa81f9274c07dd12b8571e34c04f1642d77",
+        "explorer": "https://bscscan.com/token/0xb355117fde51e245ac4d6e9dc69c74eb8314c777"
       }
     },
     {
-      "symbol": "EPEP",
-      "name": "Epep",
-      "token_address": "0xbe386017dda64e85c5cef5360c265a18a5150777",
-      "pool_address": "0x19d3b4ad525cfcc87f77cb0ddff1a0914284d2e4d238f477e320fec408d37b65",
-      "reserve_usd": 19577.964,
-      "volume_24h_usd": 6806.9457979325,
-      "price_usd": 1.32048459538003e-05,
-      "created_at": "2026-12-03T10:37:51Z",
-      "age_hours": 0.05,
+      "symbol": "Jesus",
+      "name": "So Did Jesus",
+      "token_address": "0x7b2540b5ded429d8023a22403c40b1cd69d27777",
+      "pool_address": "0x450b259c05909ce6dfa603291035caf02b44ffe4",
+      "reserve_usd": 12427.9771,
+      "volume_24h_usd": 11542.8845470938,
+      "price_usd": 6.14163492837415e-05,
+      "created_at": "2026-12-04T07:04:42Z",
+      "age_hours": 0.18,
       "network": "bsc",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xbe386017dda64e85c5cef5360c265a18a5150777&chainID=56"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x7b2540b5ded429d8023a22403c40b1cd69d27777&chainID=56"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24EPEP%20OR%200xbe386017dda64e85c5cef5360c265a18a5150777&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24Jesus%20OR%200x7b2540b5ded429d8023a22403c40b1cd69d27777&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x19d3b4ad525cfcc87f77cb0ddff1a0914284d2e4d238f477e320fec408d37b65",
-        "explorer": "https://bscscan.com/token/0xbe386017dda64e85c5cef5360c265a18a5150777"
+        "dexscreener": "https://dexscreener.com/bsc/0x450b259c05909ce6dfa603291035caf02b44ffe4",
+        "explorer": "https://bscscan.com/token/0x7b2540b5ded429d8023a22403c40b1cd69d27777"
       }
     },
     {
-      "symbol": "UNITED",
-      "name": "decentralized but united",
-      "token_address": "0xe9d54e508aa88761bc0ffab32acf0f1bf7137777",
-      "pool_address": "0x3369013a9f5f96d06b516986a6264796fe9cc813",
-      "reserve_usd": 10014.2317,
-      "volume_24h_usd": 8034.664078841,
-      "price_usd": 5.37486281892986e-05,
-      "created_at": "2026-12-03T10:38:59Z",
-      "age_hours": 0.03,
-      "network": "bsc",
+      "symbol": "TENCENTB",
+      "name": "Tencent Holdings Tokenized bStocks",
+      "token_address": "0x95f0730563b3ade946c98404737c4d65302c4aa7",
+      "pool_address": "0x2c345e20790798a6481bbaf536c2d00161f3c567",
+      "reserve_usd": 11465.3885,
+      "volume_24h_usd": 2268.4713525388,
+      "price_usd": 8.30618864127747e-11,
+      "created_at": "2026-12-04T06:53:35Z",
+      "age_hours": 0.36,
+      "network": "base",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xe9d54e508aa88761bc0ffab32acf0f1bf7137777&chainID=56"
+        "status": "checked_ok",
+        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24UNITED%20OR%200xe9d54e508aa88761bc0ffab32acf0f1bf7137777&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24TENCENTB%20OR%200x95f0730563b3ade946c98404737c4d65302c4aa7&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x3369013a9f5f96d06b516986a6264796fe9cc813",
-        "explorer": "https://bscscan.com/token/0xe9d54e508aa88761bc0ffab32acf0f1bf7137777"
+        "dexscreener": "https://dexscreener.com/base/0x2c345e20790798a6481bbaf536c2d00161f3c567",
+        "explorer": "https://basescan.org/token/0x95f0730563b3ade946c98404737c4d65302c4aa7"
       }
     },
     {
-      "symbol": "WTFBBQ",
-      "name": "WTFBBQ",
-      "token_address": "0x8e5508813cc37e0092e8e589ff145de28e96ad6a",
-      "pool_address": "0x6e2ffb6771c9fc02d21b8a37bc137684e8f2926e37a28185e242b64bf66066cd",
-      "reserve_usd": 5726.3809,
-      "volume_24h_usd": 44865.419159471,
-      "price_usd": 5.98124250965905e-06,
-      "created_at": "2026-12-03T08:54:59Z",
-      "age_hours": 1.76,
+      "symbol": "RENN",
+      "name": "Renn Finance",
+      "token_address": "0xa3e27acb9041f94c596e41e22b4e8fe839f81d7e",
+      "pool_address": "0xdd530d90cc3ba1af7ea9dad7569056226debd98a",
+      "reserve_usd": 8060.3402,
+      "volume_24h_usd": 5381.4466684605,
+      "price_usd": 1.49050772479197e-05,
+      "created_at": "2026-12-04T05:59:35Z",
+      "age_hours": 1.26,
       "network": "eth",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x8e5508813cc37e0092e8e589ff145de28e96ad6a&chainID=1"
+        "status": "checked_ok",
+        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24WTFBBQ%20OR%200x8e5508813cc37e0092e8e589ff145de28e96ad6a&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24RENN%20OR%200xa3e27acb9041f94c596e41e22b4e8fe839f81d7e&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0x6e2ffb6771c9fc02d21b8a37bc137684e8f2926e37a28185e242b64bf66066cd",
-        "explorer": "https://etherscan.io/token/0x8e5508813cc37e0092e8e589ff145de28e96ad6a"
+        "dexscreener": "https://dexscreener.com/eth/0xdd530d90cc3ba1af7ea9dad7569056226debd98a",
+        "explorer": "https://etherscan.io/token/0xa3e27acb9041f94c596e41e22b4e8fe839f81d7e"
       }
     }
   ]
