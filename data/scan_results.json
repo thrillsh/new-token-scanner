@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T10:24:11.249553",
+  "generated_at": "2026-12-07T23:58:30.572444",
   "candidates": [
     {
-      "symbol": "NOF",
-      "name": "National Oil Fund",
-      "token_address": "0x0d91173ceff92e70a28a8608e817e3b47522582c",
-      "pool_address": "0xe5d97d50cd9cca14a82071cfa5f7f6b5d3a98945d4983e09652e9d2cbe42a15e",
-      "reserve_usd": 72681514.2422,
-      "volume_24h_usd": 31450.2657156877,
-      "price_usd": 0.0484516513669373,
-      "created_at": "2026-12-07T09:55:59Z",
+      "symbol": "TRC20",
+      "name": "USDT TRC20",
+      "token_address": "0x3bf42274e2acbc447401f28d3e4c2e7789c9c9a3",
+      "pool_address": "0x293221bedd601474a2bf13ed8c25a0d1806cb150545a16006307dc3963254b9c",
+      "reserve_usd": 107990142.5582,
+      "volume_24h_usd": 59880.6710298451,
+      "price_usd": 0.108575009393511,
+      "created_at": "2026-12-07T23:29:52Z",
       "age_hours": 0.46,
       "network": "base",
       "website": null,
@@ -17,26 +17,242 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x0d91173ceff92e70a28a8608e817e3b47522582c&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3bf42274e2acbc447401f28d3e4c2e7789c9c9a3&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24NOF%20OR%200x0d91173ceff92e70a28a8608e817e3b47522582c&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24TRC20%20OR%200x3bf42274e2acbc447401f28d3e4c2e7789c9c9a3&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0xe5d97d50cd9cca14a82071cfa5f7f6b5d3a98945d4983e09652e9d2cbe42a15e",
-        "explorer": "https://basescan.org/token/0x0d91173ceff92e70a28a8608e817e3b47522582c"
+        "dexscreener": "https://dexscreener.com/base/0x293221bedd601474a2bf13ed8c25a0d1806cb150545a16006307dc3963254b9c",
+        "explorer": "https://basescan.org/token/0x3bf42274e2acbc447401f28d3e4c2e7789c9c9a3"
+      }
+    },
+    {
+      "symbol": "ERC20",
+      "name": "USDT ERC20",
+      "token_address": "0x231b5e5c3a935ab6a3b6936b4e00e6409492509e",
+      "pool_address": "0xfb1567c366d6471496fcb89d4e07b7223e68b66d4e0b092442456d2f790e125a",
+      "reserve_usd": 107990142.5582,
+      "volume_24h_usd": 59880.7116155568,
+      "price_usd": 0.108575009461744,
+      "created_at": "2026-12-07T23:29:38Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x231b5e5c3a935ab6a3b6936b4e00e6409492509e&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24ERC20%20OR%200x231b5e5c3a935ab6a3b6936b4e00e6409492509e&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0xfb1567c366d6471496fcb89d4e07b7223e68b66d4e0b092442456d2f790e125a",
+        "explorer": "https://basescan.org/token/0x231b5e5c3a935ab6a3b6936b4e00e6409492509e"
+      }
+    },
+    {
+      "symbol": "United Bitcoin Fund",
+      "name": "UBF",
+      "token_address": "0x2f86689b01db8631d01498e2b3d00e1d237c2b70",
+      "pool_address": "0xb21004e12d97681255585016bd97ab3f5f4d61e9e08ff6fb679d7415197cd8f5",
+      "reserve_usd": 88592867.9785,
+      "volume_24h_usd": 30686.9860845158,
+      "price_usd": 0.0890728149939106,
+      "created_at": "2026-12-07T23:29:52Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x2f86689b01db8631d01498e2b3d00e1d237c2b70&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24United%20Bitcoin%20Fund%20OR%200x2f86689b01db8631d01498e2b3d00e1d237c2b70&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0xb21004e12d97681255585016bd97ab3f5f4d61e9e08ff6fb679d7415197cd8f5",
+        "explorer": "https://basescan.org/token/0x2f86689b01db8631d01498e2b3d00e1d237c2b70"
+      }
+    },
+    {
+      "symbol": "Quantum Resistant Ledger",
+      "name": "QRL",
+      "token_address": "0x39b84757b6f8b34cad9f1aa55d8d197f93e214eb",
+      "pool_address": "0xc5271a47cd62eeeeac3f686cb111a279616f54a509ed089319688fea5a31545a",
+      "reserve_usd": 87536693.8484,
+      "volume_24h_usd": 89367.1544181354,
+      "price_usd": 0.0880109122376297,
+      "created_at": "2026-12-07T23:29:41Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x39b84757b6f8b34cad9f1aa55d8d197f93e214eb&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24Quantum%20Resistant%20Ledger%20OR%200x39b84757b6f8b34cad9f1aa55d8d197f93e214eb&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0xc5271a47cd62eeeeac3f686cb111a279616f54a509ed089319688fea5a31545a",
+        "explorer": "https://basescan.org/token/0x39b84757b6f8b34cad9f1aa55d8d197f93e214eb"
+      }
+    },
+    {
+      "symbol": "United States Oil Ventures",
+      "name": "USOV",
+      "token_address": "0x329d412fd6dec62fd09ee012195a8c156c734f0d",
+      "pool_address": "0x95443dc99ab95be56a303ded7fce8fcea1a62dfdfaac158735f28e05fcd108ef",
+      "reserve_usd": 85975217.1508,
+      "volume_24h_usd": 60172.7966736558,
+      "price_usd": 0.0864409658295313,
+      "created_at": "2026-12-07T23:29:41Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x329d412fd6dec62fd09ee012195a8c156c734f0d&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24United%20States%20Oil%20Ventures%20OR%200x329d412fd6dec62fd09ee012195a8c156c734f0d&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0x95443dc99ab95be56a303ded7fce8fcea1a62dfdfaac158735f28e05fcd108ef",
+        "explorer": "https://basescan.org/token/0x329d412fd6dec62fd09ee012195a8c156c734f0d"
+      }
+    },
+    {
+      "symbol": "PROJECT VIDA",
+      "name": "VIDA",
+      "token_address": "0x208931074305aecac52472877d0ba16e5e92d83d",
+      "pool_address": "0xec3f8105942223a0f3b5b5496350e6cd250ea67c84f58b772e7c2229851de2cc",
+      "reserve_usd": 74077113.7784,
+      "volume_24h_usd": 139726.846275979,
+      "price_usd": 0.0744783548297574,
+      "created_at": "2026-12-07T23:29:38Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x208931074305aecac52472877d0ba16e5e92d83d&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24PROJECT%20VIDA%20OR%200x208931074305aecac52472877d0ba16e5e92d83d&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0xec3f8105942223a0f3b5b5496350e6cd250ea67c84f58b772e7c2229851de2cc",
+        "explorer": "https://basescan.org/token/0x208931074305aecac52472877d0ba16e5e92d83d"
+      }
+    },
+    {
+      "symbol": "USFF",
+      "name": "United States Federal Fund",
+      "token_address": "0x2fc8e89ba97b192607a6b1b506440381d8b632ce",
+      "pool_address": "0x240604d4f260ddae3b20d2d046705392eb43a1eda66e1d5fef69b139b7ec41e7",
+      "reserve_usd": 73559761.2764,
+      "volume_24h_usd": 120020.881112106,
+      "price_usd": 0.0739581684772202,
+      "created_at": "2026-12-07T23:29:39Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x2fc8e89ba97b192607a6b1b506440381d8b632ce&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24USFF%20OR%200x2fc8e89ba97b192607a6b1b506440381d8b632ce&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0x240604d4f260ddae3b20d2d046705392eb43a1eda66e1d5fef69b139b7ec41e7",
+        "explorer": "https://basescan.org/token/0x2fc8e89ba97b192607a6b1b506440381d8b632ce"
+      }
+    },
+    {
+      "symbol": "NOF",
+      "name": "National Oil Fund",
+      "token_address": "0x1268d40277c00a36ba39603f1894d2268d4a3adc",
+      "pool_address": "0x07dbee92d809b6bf35fe5e01bf71acdcec4a880ed17d03e2ae0d4444ea73cd84",
+      "reserve_usd": 48622227.2028,
+      "volume_24h_usd": 30541.1677750642,
+      "price_usd": 0.0488856638247112,
+      "created_at": "2026-12-07T23:29:41Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1268d40277c00a36ba39603f1894d2268d4a3adc&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24NOF%20OR%200x1268d40277c00a36ba39603f1894d2268d4a3adc&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0x07dbee92d809b6bf35fe5e01bf71acdcec4a880ed17d03e2ae0d4444ea73cd84",
+        "explorer": "https://basescan.org/token/0x1268d40277c00a36ba39603f1894d2268d4a3adc"
+      }
+    },
+    {
+      "symbol": "UBF",
+      "name": "United Bitcoin Fund",
+      "token_address": "0x0bc87b7acec6aa47ab81e1ed68492551affcb72a",
+      "pool_address": "0x3f721a955a5ef3bff5989a4e57b3746aef8388477035445c10777a3425509e24",
+      "reserve_usd": 44745940.2972,
+      "volume_24h_usd": 74741.0235223633,
+      "price_usd": 0.044988081880584,
+      "created_at": "2026-12-07T23:29:38Z",
+      "age_hours": 0.46,
+      "network": "base",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x0bc87b7acec6aa47ab81e1ed68492551affcb72a&chainID=8453"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24UBF%20OR%200x0bc87b7acec6aa47ab81e1ed68492551affcb72a&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/base/0x3f721a955a5ef3bff5989a4e57b3746aef8388477035445c10777a3425509e24",
+        "explorer": "https://basescan.org/token/0x0bc87b7acec6aa47ab81e1ed68492551affcb72a"
       }
     },
     {
       "symbol": "National Oil Fund",
       "name": "NOF",
-      "token_address": "0x3df637b9ee77492ac67f356a6bc34f1d4fc7eb38",
-      "pool_address": "0x56a77493436fd010330fd5da17272e3a1d6e261aa41e5cc250b067c12e387e4f",
-      "reserve_usd": 51691092.6505,
-      "volume_24h_usd": 124040.555881222,
-      "price_usd": 0.0344516541322793,
-      "created_at": "2026-12-07T09:55:58Z",
+      "token_address": "0x233bc25981279f7b4151adc735debed0e674ae47",
+      "pool_address": "0xc16ba894a645de24c18f0af24b97e6cf8de58c8937d4c127219e6031c1fd40e9",
+      "reserve_usd": 34541155.5213,
+      "volume_24h_usd": 120604.877504872,
+      "price_usd": 0.0347282163073646,
+      "created_at": "2026-12-07T23:29:39Z",
       "age_hours": 0.46,
       "network": "base",
       "website": null,
@@ -44,26 +260,26 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3df637b9ee77492ac67f356a6bc34f1d4fc7eb38&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x233bc25981279f7b4151adc735debed0e674ae47&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24National%20Oil%20Fund%20OR%200x3df637b9ee77492ac67f356a6bc34f1d4fc7eb38&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24National%20Oil%20Fund%20OR%200x233bc25981279f7b4151adc735debed0e674ae47&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0x56a77493436fd010330fd5da17272e3a1d6e261aa41e5cc250b067c12e387e4f",
-        "explorer": "https://basescan.org/token/0x3df637b9ee77492ac67f356a6bc34f1d4fc7eb38"
+        "dexscreener": "https://dexscreener.com/base/0xc16ba894a645de24c18f0af24b97e6cf8de58c8937d4c127219e6031c1fd40e9",
+        "explorer": "https://basescan.org/token/0x233bc25981279f7b4151adc735debed0e674ae47"
       }
     },
     {
-      "symbol": "UBF",
-      "name": "UBF",
-      "token_address": "0x3a0a04030facee6e532aa511e39152a4ece9c475",
-      "pool_address": "0x5b69102b302f33a2275141c24dab4f1b4d546b22c81ec8f535735b41ba6fabaf",
-      "reserve_usd": 43658199.0377,
-      "volume_24h_usd": 45275.0575350356,
-      "price_usd": 0.0291038110271962,
-      "created_at": "2026-12-07T09:55:58Z",
+      "symbol": "TRC20",
+      "name": "TRON (TRC20)",
+      "token_address": "0x1fc2065fcba3c29cb4a8651498bdcb736a0b74db",
+      "pool_address": "0x811971fc0f351084b263ac5d3ba503a529edd867942444004a9d9ccb9988341f",
+      "reserve_usd": 29374199.4682,
+      "volume_24h_usd": 59735.0862564493,
+      "price_usd": 0.0295329433643866,
+      "created_at": "2026-12-07T23:29:52Z",
       "age_hours": 0.46,
       "network": "base",
       "website": null,
@@ -71,26 +287,26 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3a0a04030facee6e532aa511e39152a4ece9c475&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1fc2065fcba3c29cb4a8651498bdcb736a0b74db&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24UBF%20OR%200x3a0a04030facee6e532aa511e39152a4ece9c475&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24TRC20%20OR%200x1fc2065fcba3c29cb4a8651498bdcb736a0b74db&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0x5b69102b302f33a2275141c24dab4f1b4d546b22c81ec8f535735b41ba6fabaf",
-        "explorer": "https://basescan.org/token/0x3a0a04030facee6e532aa511e39152a4ece9c475"
+        "dexscreener": "https://dexscreener.com/base/0x811971fc0f351084b263ac5d3ba503a529edd867942444004a9d9ccb9988341f",
+        "explorer": "https://basescan.org/token/0x1fc2065fcba3c29cb4a8651498bdcb736a0b74db"
       }
     },
     {
-      "symbol": "American Crypto Reserve",
-      "name": "ACR",
-      "token_address": "0x3b66e33941e62e8a25c92e7ce9bf81405b9e3d42",
-      "pool_address": "0x3a3dff8119b150a163854605e3bd0d5fcefce2b02ea3acd6ecd4c4850caba2c5",
-      "reserve_usd": 956550.6032,
-      "volume_24h_usd": 61056.1495340385,
-      "price_usd": 0.000637434485868122,
-      "created_at": "2026-12-07T09:55:57Z",
+      "symbol": "VIDA",
+      "name": "VIDA",
+      "token_address": "0x1d9937bb50d02785a0ca260dcb44ba1d52e369bc",
+      "pool_address": "0x9bae745feff91d2c22eaa422086991d1c71e69ce2d938384890189c005dee8ab",
+      "reserve_usd": 11661700.0495,
+      "volume_24h_usd": 65938.8044678694,
+      "price_usd": 0.0117245171409144,
+      "created_at": "2026-12-07T23:29:38Z",
       "age_hours": 0.46,
       "network": "base",
       "website": null,
@@ -98,242 +314,80 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3b66e33941e62e8a25c92e7ce9bf81405b9e3d42&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1d9937bb50d02785a0ca260dcb44ba1d52e369bc&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24American%20Crypto%20Reserve%20OR%200x3b66e33941e62e8a25c92e7ce9bf81405b9e3d42&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24VIDA%20OR%200x1d9937bb50d02785a0ca260dcb44ba1d52e369bc&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0x3a3dff8119b150a163854605e3bd0d5fcefce2b02ea3acd6ecd4c4850caba2c5",
-        "explorer": "https://basescan.org/token/0x3b66e33941e62e8a25c92e7ce9bf81405b9e3d42"
+        "dexscreener": "https://dexscreener.com/base/0x9bae745feff91d2c22eaa422086991d1c71e69ce2d938384890189c005dee8ab",
+        "explorer": "https://basescan.org/token/0x1d9937bb50d02785a0ca260dcb44ba1d52e369bc"
       }
     },
     {
-      "symbol": "SI",
-      "name": "Super Inu",
-      "token_address": "0x3ee232fbab10a174ab33875a725cca12766bdc9d",
-      "pool_address": "0xe0e6c1b52c7d175f9db761f90638601877090a15",
-      "reserve_usd": 137807.8496,
-      "volume_24h_usd": 9221.62085248,
-      "price_usd": 8.19111272525043e-06,
-      "created_at": "2026-12-07T10:02:47Z",
-      "age_hours": 0.34,
+      "symbol": "USCR",
+      "name": "USCR",
+      "token_address": "0x1f94c69844f278d6b916f1895a8188300af8c0c2",
+      "pool_address": "0xe9a93abd9d64e70ff753be247079e8d507704f6d7473b35ca7d3aaaa776ae2f7",
+      "reserve_usd": 2450601.0444,
+      "volume_24h_usd": 88491.1980475204,
+      "price_usd": 0.00246360205170899,
+      "created_at": "2026-12-07T23:29:38Z",
+      "age_hours": 0.46,
       "network": "base",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x3ee232fbab10a174ab33875a725cca12766bdc9d&chainID=8453"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1f94c69844f278d6b916f1895a8188300af8c0c2&chainID=8453"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24SI%20OR%200x3ee232fbab10a174ab33875a725cca12766bdc9d&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24USCR%20OR%200x1f94c69844f278d6b916f1895a8188300af8c0c2&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/base/0xe0e6c1b52c7d175f9db761f90638601877090a15",
-        "explorer": "https://basescan.org/token/0x3ee232fbab10a174ab33875a725cca12766bdc9d"
+        "dexscreener": "https://dexscreener.com/base/0xe9a93abd9d64e70ff753be247079e8d507704f6d7473b35ca7d3aaaa776ae2f7",
+        "explorer": "https://basescan.org/token/0x1f94c69844f278d6b916f1895a8188300af8c0c2"
       }
     },
     {
-      "symbol": "weETH",
-      "name": "Wrapped eETH",
-      "token_address": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
-      "pool_address": "0xa91cd9398ffb56f80e26a97b7d41d44ce496b4de22a32f9b0d78d9b03d6b96e9",
-      "reserve_usd": 68165.4761,
-      "volume_24h_usd": 1380.9387765056,
-      "price_usd": 1663.08609853806,
-      "created_at": "2026-12-07T08:18:23Z",
-      "age_hours": 2.08,
-      "network": "eth",
-      "website": "https://www.ether.fi",
-      "twitter_handle": "ether_fi",
-      "description": "Ether.fi's eETH is a decentralized, non-custodial liquid staking token that enables Ethereum holders to earn staking rewards while maintaining full liquidity and control over their assets. eETH along with its wrapped non-rebasing version, weETH, integrates seamlessly with the Ethereum ecosystem, offering users a flexible and secure way to contribute to network validation and participate in the DeFi space. ",
-      "honeypot": {
-        "status": "checked_ok",
-        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
-      },
-      "links": {
-        "x_link": "https://x.com/ether_fi",
-        "x_link_is_self_reported": true,
-        "website": "https://www.ether.fi",
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0xa91cd9398ffb56f80e26a97b7d41d44ce496b4de22a32f9b0d78d9b03d6b96e9",
-        "explorer": "https://etherscan.io/token/0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee"
-      }
-    },
-    {
-      "symbol": "GAL",
-      "name": "GalaxyCoin",
-      "token_address": "0x07a426d4e9fe3cb903a2f02e5864298432708e89",
-      "pool_address": "0xa4c92cf1a6ed8e6c0392b842b7e755cb71f2ef07",
-      "reserve_usd": 63132.089,
-      "volume_24h_usd": 46723.6902992177,
-      "price_usd": 0.000229861521852336,
-      "created_at": "2026-12-07T10:15:42Z",
-      "age_hours": 0.13,
+      "symbol": "HOPE",
+      "name": "HOPE",
+      "token_address": "0x7488e35f08ebbee07f953e9e326f729346503b70",
+      "pool_address": "0xe55c8da6dc2911661019729c77c86e5f841526e0",
+      "reserve_usd": 124508.5276,
+      "volume_24h_usd": 3312.2267034839,
+      "price_usd": 6.94388793564596e-06,
+      "created_at": "2026-12-07T23:52:58Z",
+      "age_hours": 0.07,
       "network": "bsc",
       "website": null,
       "twitter_handle": null,
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x07a426d4e9fe3cb903a2f02e5864298432708e89&chainID=56"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x7488e35f08ebbee07f953e9e326f729346503b70&chainID=56"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24GAL%20OR%200x07a426d4e9fe3cb903a2f02e5864298432708e89&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24HOPE%20OR%200x7488e35f08ebbee07f953e9e326f729346503b70&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0xa4c92cf1a6ed8e6c0392b842b7e755cb71f2ef07",
-        "explorer": "https://bscscan.com/token/0x07a426d4e9fe3cb903a2f02e5864298432708e89"
+        "dexscreener": "https://dexscreener.com/bsc/0xe55c8da6dc2911661019729c77c86e5f841526e0",
+        "explorer": "https://bscscan.com/token/0x7488e35f08ebbee07f953e9e326f729346503b70"
       }
     },
     {
-      "symbol": "AMC",
-      "name": "A Meme Coin",
-      "token_address": "0x1c8ec5b4d7c591f2d188ed5c73e29ccc72bfdc75",
-      "pool_address": "0x1c18d2786448ccbfdc73d196cbc48d0677fd5b55",
-      "reserve_usd": 42857.2596,
-      "volume_24h_usd": 33302.0896270806,
-      "price_usd": 4.44525660408226e-06,
-      "created_at": "2026-12-07T07:49:23Z",
-      "age_hours": 2.57,
-      "network": "eth",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "checked_ok",
-        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24AMC%20OR%200x1c8ec5b4d7c591f2d188ed5c73e29ccc72bfdc75&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0x1c18d2786448ccbfdc73d196cbc48d0677fd5b55",
-        "explorer": "https://etherscan.io/token/0x1c8ec5b4d7c591f2d188ed5c73e29ccc72bfdc75"
-      }
-    },
-    {
-      "symbol": "DUCK",
-      "name": "DUCK",
-      "token_address": "0x19d9b3cc4df8ad49d3910b46780adeef492b31cf",
-      "pool_address": "0x8e8ad12ef118c3d7a89f834a1339fee7fc0bc6d3",
-      "reserve_usd": 36488.0421,
-      "volume_24h_usd": 3581.453944757,
-      "price_usd": 1.15501557838542e-05,
-      "created_at": "2026-12-07T10:17:24Z",
-      "age_hours": 0.1,
-      "network": "bsc",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x19d9b3cc4df8ad49d3910b46780adeef492b31cf&chainID=56"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24DUCK%20OR%200x19d9b3cc4df8ad49d3910b46780adeef492b31cf&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x8e8ad12ef118c3d7a89f834a1339fee7fc0bc6d3",
-        "explorer": "https://bscscan.com/token/0x19d9b3cc4df8ad49d3910b46780adeef492b31cf"
-      }
-    },
-    {
-      "symbol": "BITCOINER",
-      "name": "Bitcoiner",
-      "token_address": "0x5dfd81f13ed0c2d589ff90c842e4e34319615749",
-      "pool_address": "0x229fef460ab8ba11c3a5bb9a45f9d4ea70c349ca",
-      "reserve_usd": 22622.6235,
-      "volume_24h_usd": 94630.1099283887,
-      "price_usd": 0.000102138439252061,
-      "created_at": "2026-12-07T07:43:23Z",
-      "age_hours": 2.67,
-      "network": "eth",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "checked_ok",
-        "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24BITCOINER%20OR%200x5dfd81f13ed0c2d589ff90c842e4e34319615749&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0x229fef460ab8ba11c3a5bb9a45f9d4ea70c349ca",
-        "explorer": "https://etherscan.io/token/0x5dfd81f13ed0c2d589ff90c842e4e34319615749"
-      }
-    },
-    {
-      "symbol": "PEI",
-      "name": "Pepe Intelligence",
-      "token_address": "0x9579dde255f9a982d2598ff87fdcf2887ea8a273",
-      "pool_address": "0x0f1f0df6a8ee97b0d2230abaf4098cf69ad5156d601c4d0359e20d28e26c5a8e",
-      "reserve_usd": 22533.385,
-      "volume_24h_usd": 65657.9030179324,
-      "price_usd": 0.00224644557028366,
-      "created_at": "2026-12-07T07:23:11Z",
-      "age_hours": 3.0,
-      "network": "eth",
-      "website": "https://www.pepeintel.com",
-      "twitter_handle": "pei_erc20",
-      "description": "Pepe Intelligence ($PEI) is an Ethereum-based meme token inspired by internet culture and the Pepe character. The project uses community participation, digital artwork, and social engagement to build an entertainment-focused token ecosystem. $PEI serves as a cultural and community symbol within the meme-token market, with activity centered on content, updates, and community growth. Pepe Intelligence does not present itself as a financial product, guarantee of profit, or investment strategy, and it provides no promise of future value or returns.\n\n\n\n",
-      "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x9579dde255f9a982d2598ff87fdcf2887ea8a273&chainID=1"
-      },
-      "links": {
-        "x_link": "https://x.com/pei_erc20",
-        "x_link_is_self_reported": true,
-        "website": "https://www.pepeintel.com",
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0x0f1f0df6a8ee97b0d2230abaf4098cf69ad5156d601c4d0359e20d28e26c5a8e",
-        "explorer": "https://etherscan.io/token/0x9579dde255f9a982d2598ff87fdcf2887ea8a273"
-      }
-    },
-    {
-      "symbol": "\u9f99\u4e95",
-      "name": "\u9f99\u4e95",
-      "token_address": "0x6dc0f43f5b62d5ca0dab07457805f49fb6b28777",
-      "pool_address": "0x3dea73a6fac7a9ea2e95c929088cbc60ab0a8c5873c018419f2d67e74667274f",
-      "reserve_usd": 17854.6085,
-      "volume_24h_usd": 6745.789734768,
-      "price_usd": 1.0752655752133e-05,
-      "created_at": "2026-12-07T10:20:15Z",
-      "age_hours": 0.05,
-      "network": "bsc",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x6dc0f43f5b62d5ca0dab07457805f49fb6b28777&chainID=56"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24%E9%BE%99%E4%BA%95%20OR%200x6dc0f43f5b62d5ca0dab07457805f49fb6b28777&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x3dea73a6fac7a9ea2e95c929088cbc60ab0a8c5873c018419f2d67e74667274f",
-        "explorer": "https://bscscan.com/token/0x6dc0f43f5b62d5ca0dab07457805f49fb6b28777"
-      }
-    },
-    {
-      "symbol": "mao",
-      "name": "just a mao",
-      "token_address": "0x560cd68ecdd80ac5cadfbf7c332d3e6a76977777",
-      "pool_address": "0x1355f287afef8149dcba335750de69f93af0f822",
-      "reserve_usd": 13379.3036,
-      "volume_24h_usd": 17499.5163413965,
-      "price_usd": 8.16498107689845e-05,
-      "created_at": "2026-12-07T10:18:05Z",
+      "symbol": "\u55b5\u55b5",
+      "name": "Miaomiaocoin",
+      "token_address": "0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c",
+      "pool_address": "0xcb982474d07f812e38b2558ff5087aabd502fc38",
+      "reserve_usd": 44956.0002,
+      "volume_24h_usd": 74453.6836405076,
+      "price_usd": 0.0011595617428391,
+      "created_at": "2026-12-07T23:52:04Z",
       "age_hours": 0.09,
       "network": "bsc",
       "website": null,
@@ -341,81 +395,27 @@
       "description": null,
       "honeypot": {
         "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x560cd68ecdd80ac5cadfbf7c332d3e6a76977777&chainID=56"
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c&chainID=56"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24mao%20OR%200x560cd68ecdd80ac5cadfbf7c332d3e6a76977777&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24%E5%96%B5%E5%96%B5%20OR%200xbeb66605591bf1c0de0499dc1d52221cf59d6b1c&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x1355f287afef8149dcba335750de69f93af0f822",
-        "explorer": "https://bscscan.com/token/0x560cd68ecdd80ac5cadfbf7c332d3e6a76977777"
+        "dexscreener": "https://dexscreener.com/bsc/0xcb982474d07f812e38b2558ff5087aabd502fc38",
+        "explorer": "https://bscscan.com/token/0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c"
       }
     },
     {
-      "symbol": "ZEC",
-      "name": "Zesty Estrogenic Coin",
-      "token_address": "0xe885dfafa04d7d5d81ada4e1acc3859aec647777",
-      "pool_address": "0x6f61f4d3fdcfc5f74634604e1c61776312f15add",
-      "reserve_usd": 9386.6333,
-      "volume_24h_usd": 5685.7801953888,
-      "price_usd": 4.15124453171703e-05,
-      "created_at": "2026-12-07T10:20:49Z",
-      "age_hours": 0.04,
-      "network": "bsc",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xe885dfafa04d7d5d81ada4e1acc3859aec647777&chainID=56"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24ZEC%20OR%200xe885dfafa04d7d5d81ada4e1acc3859aec647777&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/bsc/0x6f61f4d3fdcfc5f74634604e1c61776312f15add",
-        "explorer": "https://bscscan.com/token/0xe885dfafa04d7d5d81ada4e1acc3859aec647777"
-      }
-    },
-    {
-      "symbol": "VSN",
-      "name": "Vision",
-      "token_address": "0xf3f3e877de635dbcd0800e44ef07dc8afca86211",
-      "pool_address": "0xd6eb9aa825450f8e04736551bb202105ef88566737c846043ff226a57b6a9459",
-      "reserve_usd": 8385.0405,
-      "volume_24h_usd": 3689.2164642488,
-      "price_usd": 1.52702389479085e-11,
-      "created_at": "2026-12-07T07:25:11Z",
-      "age_hours": 2.97,
-      "network": "eth",
-      "website": null,
-      "twitter_handle": null,
-      "description": null,
-      "honeypot": {
-        "status": "unknown",
-        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0xf3f3e877de635dbcd0800e44ef07dc8afca86211&chainID=1"
-      },
-      "links": {
-        "x_link": "https://x.com/search?q=%24VSN%20OR%200xf3f3e877de635dbcd0800e44ef07dc8afca86211&src=typed_query&f=live",
-        "x_link_is_self_reported": false,
-        "website": null,
-        "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0xd6eb9aa825450f8e04736551bb202105ef88566737c846043ff226a57b6a9459",
-        "explorer": "https://etherscan.io/token/0xf3f3e877de635dbcd0800e44ef07dc8afca86211"
-      }
-    },
-    {
-      "symbol": "CTM",
-      "name": "c8ntinuum",
-      "token_address": "0x79f01d45761fb6fa61f606ca5bdc2cae003a0d93",
-      "pool_address": "0x5932c3301834f1fb4e696a5b1541ef742d960fd2",
-      "reserve_usd": 6460.1919,
-      "volume_24h_usd": 1850.079559848,
-      "price_usd": 9.817114390437e-12,
-      "created_at": "2026-12-07T07:56:59Z",
-      "age_hours": 2.44,
+      "symbol": "ATNC",
+      "name": "Athenaic",
+      "token_address": "0x85f3313c45fa050b3a7e3e42a11eb8c8619612b9",
+      "pool_address": "0x8b9f41245a9cf3cab5ee4bc54a673e4931ba8d54",
+      "reserve_usd": 42760.6462,
+      "volume_24h_usd": 31726.8793274781,
+      "price_usd": 4.55315973969021e-06,
+      "created_at": "2026-12-07T22:12:23Z",
+      "age_hours": 1.75,
       "network": "eth",
       "website": null,
       "twitter_handle": null,
@@ -425,12 +425,228 @@
         "detail": "honeypot.is found no sell restriction -- NOT a full safety guarantee"
       },
       "links": {
-        "x_link": "https://x.com/search?q=%24CTM%20OR%200x79f01d45761fb6fa61f606ca5bdc2cae003a0d93&src=typed_query&f=live",
+        "x_link": "https://x.com/search?q=%24ATNC%20OR%200x85f3313c45fa050b3a7e3e42a11eb8c8619612b9&src=typed_query&f=live",
         "x_link_is_self_reported": false,
         "website": null,
         "website_is_social_post": false,
-        "dexscreener": "https://dexscreener.com/eth/0x5932c3301834f1fb4e696a5b1541ef742d960fd2",
-        "explorer": "https://etherscan.io/token/0x79f01d45761fb6fa61f606ca5bdc2cae003a0d93"
+        "dexscreener": "https://dexscreener.com/eth/0x8b9f41245a9cf3cab5ee4bc54a673e4931ba8d54",
+        "explorer": "https://etherscan.io/token/0x85f3313c45fa050b3a7e3e42a11eb8c8619612b9"
+      }
+    },
+    {
+      "symbol": "CAT",
+      "name": "CAT",
+      "token_address": "0x04623ee3fcf6da5b7a1c8a4b4c664232f9ff5008",
+      "pool_address": "0x81dc1ff37cf7fa9327b07f2424645f6ff38981df",
+      "reserve_usd": 37196.8994,
+      "volume_24h_usd": 3565.3500058709,
+      "price_usd": 1.14437734384446e-05,
+      "created_at": "2026-12-07T23:50:25Z",
+      "age_hours": 0.12,
+      "network": "bsc",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x04623ee3fcf6da5b7a1c8a4b4c664232f9ff5008&chainID=56"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24CAT%20OR%200x04623ee3fcf6da5b7a1c8a4b4c664232f9ff5008&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/bsc/0x81dc1ff37cf7fa9327b07f2424645f6ff38981df",
+        "explorer": "https://bscscan.com/token/0x04623ee3fcf6da5b7a1c8a4b4c664232f9ff5008"
+      }
+    },
+    {
+      "symbol": "QUBITIFY",
+      "name": "Qubitify",
+      "token_address": "wTeCdUjtqmfDPe1pFaqhmbWhGhKVKnhPPLbaAvjXbit",
+      "pool_address": "FxPUV9Zvz7mEJ46NUMka8PHPFkbc9UYukbx9T8HW62iG",
+      "reserve_usd": 19693.6279,
+      "volume_24h_usd": 1598.4332973545,
+      "price_usd": 6.527365706372211e-05,
+      "created_at": "2026-12-07T23:55:42Z",
+      "age_hours": 0.03,
+      "network": "solana",
+      "website": "https://qubitify.app",
+      "twitter_handle": "QubitifyTokens",
+      "description": null,
+      "honeypot": {
+        "status": "not_supported",
+        "detail": "solana not supported by this honeypot check (EVM-only)"
+      },
+      "links": {
+        "x_link": "https://x.com/QubitifyTokens",
+        "x_link_is_self_reported": true,
+        "website": "https://qubitify.app",
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/solana/FxPUV9Zvz7mEJ46NUMka8PHPFkbc9UYukbx9T8HW62iG",
+        "explorer": "https://solscan.io/token/wTeCdUjtqmfDPe1pFaqhmbWhGhKVKnhPPLbaAvjXbit"
+      }
+    },
+    {
+      "symbol": "HAPPY",
+      "name": "HAPPY",
+      "token_address": "9s1ueh6i5x1Kn42s4Nkr4Z1fXwhenxUTFyQkQHVgpump",
+      "pool_address": "BedvH7ygVYxH4kNth37iDmLVh1YJqDXshZ9xyBujBJDa",
+      "reserve_usd": 17469.8774,
+      "volume_24h_usd": 5851.3203867614,
+      "price_usd": 2.609806917927422e-05,
+      "created_at": "2026-12-07T23:54:50Z",
+      "age_hours": 0.04,
+      "network": "solana",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "not_supported",
+        "detail": "solana not supported by this honeypot check (EVM-only)"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24HAPPY%20OR%209s1ueh6i5x1Kn42s4Nkr4Z1fXwhenxUTFyQkQHVgpump&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/solana/BedvH7ygVYxH4kNth37iDmLVh1YJqDXshZ9xyBujBJDa",
+        "explorer": "https://solscan.io/token/9s1ueh6i5x1Kn42s4Nkr4Z1fXwhenxUTFyQkQHVgpump"
+      }
+    },
+    {
+      "symbol": "QUBITIFY",
+      "name": "Qubitify",
+      "token_address": "CX5T45aCW7bSjDfgkkoyr36EHojcTz1qCZuhjySNBfg5",
+      "pool_address": "FAdXjhm7mRGBU2sV2RuxJ8qWcNp9uehAM1aNUeCnKyjv",
+      "reserve_usd": 11587.2295,
+      "volume_24h_usd": 3885.7177991381,
+      "price_usd": 3.172660137511811e-05,
+      "created_at": "2026-12-07T23:55:22Z",
+      "age_hours": 0.03,
+      "network": "solana",
+      "website": "https://qubitify.app",
+      "twitter_handle": "QubitifyTokens",
+      "description": null,
+      "honeypot": {
+        "status": "not_supported",
+        "detail": "solana not supported by this honeypot check (EVM-only)"
+      },
+      "links": {
+        "x_link": "https://x.com/QubitifyTokens",
+        "x_link_is_self_reported": true,
+        "website": "https://qubitify.app",
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/solana/FAdXjhm7mRGBU2sV2RuxJ8qWcNp9uehAM1aNUeCnKyjv",
+        "explorer": "https://solscan.io/token/CX5T45aCW7bSjDfgkkoyr36EHojcTz1qCZuhjySNBfg5"
+      }
+    },
+    {
+      "symbol": "DJIZZ",
+      "name": "Dizzy Jaguar",
+      "token_address": "0x244d7b2c9f4b21511c7929ccfac9a6c7363c1145",
+      "pool_address": "0x0681b49931ec802e998210b1657a98d65fc11a0c",
+      "reserve_usd": 10535.5164,
+      "volume_24h_usd": 1265.514436086,
+      "price_usd": 0.000572779449608037,
+      "created_at": "2026-12-07T23:49:50Z",
+      "age_hours": 0.13,
+      "network": "bsc",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x244d7b2c9f4b21511c7929ccfac9a6c7363c1145&chainID=56"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24DJIZZ%20OR%200x244d7b2c9f4b21511c7929ccfac9a6c7363c1145&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/bsc/0x0681b49931ec802e998210b1657a98d65fc11a0c",
+        "explorer": "https://bscscan.com/token/0x244d7b2c9f4b21511c7929ccfac9a6c7363c1145"
+      }
+    },
+    {
+      "symbol": "\u55b5\u55b5",
+      "name": "Miaomiaocoin",
+      "token_address": "0x36bef3eac6c2c3f39b88d2a53d91e69e5d697777",
+      "pool_address": "0xb6e9996f38a68de050fb58ffef1dfd647ca67358",
+      "reserve_usd": 7697.6267,
+      "volume_24h_usd": 1154.9749104631,
+      "price_usd": 2.74231786512051e-05,
+      "created_at": "2026-12-07T23:55:07Z",
+      "age_hours": 0.04,
+      "network": "bsc",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x36bef3eac6c2c3f39b88d2a53d91e69e5d697777&chainID=56"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24%E5%96%B5%E5%96%B5%20OR%200x36bef3eac6c2c3f39b88d2a53d91e69e5d697777&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/bsc/0xb6e9996f38a68de050fb58ffef1dfd647ca67358",
+        "explorer": "https://bscscan.com/token/0x36bef3eac6c2c3f39b88d2a53d91e69e5d697777"
+      }
+    },
+    {
+      "symbol": "QUPID",
+      "name": "Qupid",
+      "token_address": "0x1c44edc850800b75bfeb8a32c07a3d2e3951bfd1",
+      "pool_address": "0x8602a3daf832f3f4ce25cfedfcd2afe9b829adc83f5cb1703f7ee5ea8e68a471",
+      "reserve_usd": 7343.5238,
+      "volume_24h_usd": 1177.876098,
+      "price_usd": 7.61104734224336e-06,
+      "created_at": "2026-12-07T23:48:23Z",
+      "age_hours": 0.15,
+      "network": "eth",
+      "website": null,
+      "twitter_handle": null,
+      "description": null,
+      "honeypot": {
+        "status": "unknown",
+        "detail": "Check failed: 404 Client Error: Not Found for url: https://api.honeypot.is/v2/IsHoneypot?address=0x1c44edc850800b75bfeb8a32c07a3d2e3951bfd1&chainID=1"
+      },
+      "links": {
+        "x_link": "https://x.com/search?q=%24QUPID%20OR%200x1c44edc850800b75bfeb8a32c07a3d2e3951bfd1&src=typed_query&f=live",
+        "x_link_is_self_reported": false,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/eth/0x8602a3daf832f3f4ce25cfedfcd2afe9b829adc83f5cb1703f7ee5ea8e68a471",
+        "explorer": "https://etherscan.io/token/0x1c44edc850800b75bfeb8a32c07a3d2e3951bfd1"
+      }
+    },
+    {
+      "symbol": "Pois",
+      "name": "Pois",
+      "token_address": "9d79YKZjGz9uRuBMwHR6ShWCcfpZKHr5Pna7Gg5Wy1Yw",
+      "pool_address": "8bbfz8CguDRgu1xn936hmGzQbEnWYwJYPo6zPGyFKyqA",
+      "reserve_usd": 7085.3722,
+      "volume_24h_usd": 1274.2100182132,
+      "price_usd": 3.9361230982115245e-06,
+      "created_at": "2026-12-07T23:54:49Z",
+      "age_hours": 0.04,
+      "network": "solana",
+      "website": null,
+      "twitter_handle": "DOGAINZ/status/1971070194492768506",
+      "description": null,
+      "honeypot": {
+        "status": "not_supported",
+        "detail": "solana not supported by this honeypot check (EVM-only)"
+      },
+      "links": {
+        "x_link": "https://x.com/DOGAINZ/status/1971070194492768506",
+        "x_link_is_self_reported": true,
+        "website": null,
+        "website_is_social_post": false,
+        "dexscreener": "https://dexscreener.com/solana/8bbfz8CguDRgu1xn936hmGzQbEnWYwJYPo6zPGyFKyqA",
+        "explorer": "https://solscan.io/token/9d79YKZjGz9uRuBMwHR6ShWCcfpZKHr5Pna7Gg5Wy1Yw"
       }
     }
   ]
